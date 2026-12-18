@@ -8,6 +8,10 @@ Make AI turn the acceptance criteria into executable tests. Define expected resu
 - Test invalid input, denied access, concurrent operations and failure recovery.
 - Add regression tests for fixed bugs. Use repeatable test data.
 - Check performance and accessibility against the requirements.
+- Run the main flow on supported browsers, phones and desktops. Test keyboard access.
+- Load test staging at expected peak traffic. Compare latency and errors with the spec.
+- Ask a target user to complete a real task unaided. Record where they get stuck.
+- For AI features, replay representative inputs. Track answer quality, latency and cost across model changes.
 
 Review the assertions and coverage. Run all checks in CI. Demand actual test results, commands and known gaps.
 

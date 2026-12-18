@@ -4,16 +4,17 @@ Ask AI to automate the path from a clean checkout to production.
 
 - Choose your hosting and database in [Infrastructure](../infrastructure/README.md).
 - Generate setup instructions, build scripts and CI/CD.
-- Connect the Git repo to your host or CI pipeline. Run checks on pull requests. Deploy approved releases.
+- Connect the repo to your host or CI pipeline. Run checks on pull requests. Deploy the candidate to staging.
 - Separate development, staging and production. Version infrastructure and configuration.
 - Set environment variables and secrets. Configure the domain, DNS and TLS.
 - Gate releases on passing tests and security scans.
-- Version release artifacts. Verify migrations, backups and rollback.
+- Tag the build with its commit. Write release notes. Verify migrations, backups and rollback.
+- Put risky changes behind feature flags. Test both settings. Assign a removal date.
 - Smoke test in staging and after deployment.
 - Add structured logs, health checks, metrics and alerts.
 - Monitor errors, latency and cost. Patch dependencies. Test data restoration.
 
-Approve releases. Keep a short runbook for failures and recovery.
+Run the [production checklist](../production-ready/README.md) before [launch](../launch/README.md). Keep a short recovery runbook.
 
 ## What to check
 

@@ -25,43 +25,49 @@ Use a coding agent with repo and terminal access, such as Codex, Claude Code or 
 
 ## Build a project
 
-A Git repository is mandatory from day one.
+A Git repository is mandatory from day one. Commit the spec as you refine it.
+
+Use the [AI workflow](ai-workflow/README.md) from the first prompt. Apply [security](security/README.md) and [testing](testing/README.md) throughout.
 
 ```text
-                IDEA
-                  |
-                  v
-             [ Git repo ]
-                  |
-                  v
-            [ Research ] <-----------------+
-                  |                        |
-                  v                        | refine
-          [ Requirements ] ----------------+
-                  |
-                  v
-          [ Architecture ]
-                  |
-                  v
-         [ Infrastructure ]
-                  |
-                  v
-         [ Implementation ] <--------------+
-                  |                        |
-                  v                        | fix
-       [ Security + Testing ] --fail-------+
-                  | pass + approve
-                  v
-            [ Delivery ] ---> RUNNING PROJECT
+       IDEA -> Git repo
+                |
+                v
+  +-> Research + Validation
+  |             |
+  |             v
+  +-- Requirements + UX/UI <-------------------+
+                |                              |
+                v                              |
+    Architecture + Infrastructure              |
+                |                              |
+                v                              |
+         Data management                       |
+                |                              |
+                v                              |
+         Implementation <-----------+          |
+                |                   | fix      |
+                v                   |          |
+        Deploy to staging           |          |
+                |                   |          |
+                v                   |          |
+       Production ready? --- no ----+          |
+                | yes                          |
+                v                              |
+       Launch -> Operations --- feedback ------+
 ```
 
 1. [Research](research/README.md) - Turn an idea into an initial spec.
-2. [Requirements](requirements/README.md) - Define what to build.
-3. [Architecture](architecture/README.md) - Design how it works.
-4. [Infrastructure](infrastructure/README.md) - Choose the repo, hosting, servers and databases.
-5. [Implementation](implementation/README.md) - Direct the coding agent.
-6. [Security](security/README.md) - Protect the system from day one.
-7. [Testing](testing/README.md) - Prove that it works.
-8. [Delivery](delivery/README.md) - Ship it and keep it running.
+2. [Product validation](validation/README.md) - Find out who needs it and why.
+3. [Requirements](requirements/README.md) - Define the first release.
+4. [UX/UI design](design/README.md) - Test the main flow with a prototype.
+5. [Architecture](architecture/README.md) - Design how it works.
+6. [Infrastructure](infrastructure/README.md) - Choose hosting, servers and databases.
+7. [Data management](data/README.md) - Track data from creation to deletion.
+8. [Implementation](implementation/README.md) - Build one working feature at a time.
+9. [Delivery](delivery/README.md) - Build and deploy to staging.
+10. [Production readiness](production-ready/README.md) - Audit the release before shipping.
+11. [Launch](launch/README.md) - Roll out to real users.
+12. [Operations](operations/README.md) - Keep it running. Feed issues back into requirements.
 
 Give the agent context. Work in small steps. Verify every result.

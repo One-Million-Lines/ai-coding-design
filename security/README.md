@@ -6,6 +6,8 @@ Ask AI to identify assets, trust boundaries and attack paths before implementati
 - Isolate data by user or tenant. Validate inputs, parameterize queries and encode outputs.
 - Apply rate limits. Keep secrets out of code, prompts and logs.
 - Encrypt sensitive data in transit and at rest. Set retention rules. Use synthetic test data.
+- Review [data collection and deletion](../data/README.md). Audit access changes and exports. Redact sensitive values.
+- Test single-use, expiring recovery links. Practice rotating and revoking service keys in staging. [Account recovery](https://cheatsheetseries.owasp.org/cheatsheets/Forgot_Password_Cheat_Sheet.html) and [secrets management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html).
 - Restrict agent file, tool and network access. Treat external content as untrusted.
 - Scan code, dependencies and secrets. Fix findings and review sensitive paths yourself.
 

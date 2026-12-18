@@ -4,6 +4,7 @@ A Git repository is mandatory from day one. Keep the source, specs, migrations a
 
 - Host the repo on [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories), [GitLab](https://docs.gitlab.com/) or [Bitbucket](https://support.atlassian.com/bitbucket-cloud/). Use branches and pull requests.
 - Automate builds, tests and deployments with [GitHub Actions](https://docs.github.com/en/actions) or your Git provider's CI/CD.
+- Document one command to start local services. Use containers where useful. Match staging to production versions.
 - Give the agent provider CLIs or Git integrations to configure deployments and inspect logs. Use scoped credentials.
 
 ## Managed platforms
@@ -49,7 +50,8 @@ Run the app with Docker Compose or systemd. Keep PostgreSQL or MySQL on the same
 ## What to check
 
 - Check hosting limits, supported runtimes, background jobs and persistent storage.
-- Estimate monthly costs at expected traffic. Check database regions, backups and how to export data.
+- Estimate costs at normal and peak traffic. Set budget alerts. Check regions and export options.
+- Set limits for downtime and data loss. Time a full restore in an isolated environment.
 - Verify repo, hosting and domain ownership. Check secrets and private database access.
 
 ## Example prompts

@@ -6,6 +6,8 @@ Keep it simple. Ask AI to draw the system and explain the trade-offs.
 - Define frontend, backend, service and module boundaries.
 - Design the data model, constraints, indexes and migrations.
 - Define API contracts, versions and error responses.
+- List third-party APIs, quotas and fallback behavior. Estimate the work to switch providers.
+- Set cache expiry rules. Decide which jobs need a queue or schedule. Handle missed runs.
 - Decide how state, concurrent writes, timeouts and retries work. Handle duplicate requests.
 - Plan for load, failure and recovery.
 

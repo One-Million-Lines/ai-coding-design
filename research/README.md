@@ -8,7 +8,8 @@ Start with the problem. Keep prompts small. Give context, ask one question and d
 4. Save findings, decisions, assumptions and open questions in Markdown. Use the latest notes as context for the next prompt.
 5. Agree on the smallest useful version. Ask AI for a one-page spec with goals, features, user flows, constraints and success criteria.
 6. Refine one section per prompt. Ask for the next small task and its expected result.
-7. Review the draft and move to [Requirements](../requirements/README.md).
+7. Compare building, buying and integrating. Test the riskiest assumption with a small experiment.
+8. Take the draft to [Product validation](../validation/README.md).
 
 ## What to check
 

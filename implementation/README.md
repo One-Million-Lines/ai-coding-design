@@ -1,6 +1,6 @@
 # Implementation
 
-Give the agent the goal, repo context, constraints and acceptance criteria.
+Use the [AI workflow](../ai-workflow/README.md). Give the agent the goal, constraints and acceptance criteria.
 
 - Keep project instructions in `AGENTS.md`. Include conventions, structure and build/test commands.
 - Use one Git branch per task. Ask for a plan before large changes.
@@ -8,7 +8,8 @@ Give the agent the goal, repo context, constraints and acceptance criteria.
 - Generate code, tests, migrations and docs together.
 - Run the build, formatter, linter and type checker. Fix failures.
 - Review the diff for correctness, readability and compatibility. Use a fresh agent for review.
-- Reproduce bugs before fixing them. Refactor in tested steps. Commit verified changes.
+- Reproduce bugs with a failing test. Ask the agent to trace the cause, fix it and rerun the test.
+- Keep refactors and dependency upgrades in separate changes. Check callers and read migration notes.
 
 A task can be this simple.
 
